@@ -1,5 +1,3 @@
-Welcome to the USBSecurity wiki! You can find everything about USBSecurity application.
-
 ## What does this do?
 This program prevents your computer to plug unwanted USB drives. Useful for using your computer in public.
 ## How does this protect?
